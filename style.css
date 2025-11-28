@@ -1,0 +1,199 @@
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    margin: 0;
+    background-color: black;
+}
+
+.container{
+    width: 100%;
+    height: 100%;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;    
+}
+
+.sun{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(255, 196, 0);
+    border-radius: 100%;
+    position: fixed;
+    box-shadow: 0 0 100px rgb(255, 196, 0);
+}
+
+
+.planet{
+    width: 50px;
+    height: 50px;
+    background-color: blue;
+    box-shadow: 0 0 100px blue;
+    border-radius: 100%;
+    position: absolute;
+    animation: orbit 3s infinite;
+    animation-timing-function: linear;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes orbit {
+    from {
+        transform: rotate(0) translate(100px) rotate(0);
+        z-index: 1;
+    }
+    to {
+        transform: rotate(360deg) translate(100px) rotate(-360deg);
+        z-index: -2;
+    }
+}
+
+.planet2{
+    width: 50px;
+    height: 50px;
+    background-color: skyblue;
+    box-shadow: 0 0 100px skyblue;
+    border-radius: 100%;
+    position: absolute;
+    animation: orbit2 5s infinite;
+    animation-timing-function: linear;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes orbit2 {
+    from {
+        transform: rotate(0) translate(200px) rotate(0);
+        z-index: 1;
+    }
+    to {
+        transform: rotate(360deg) translate(200px) rotate(360deg);
+        z-index: -2;
+    }
+}
+
+.planet3{
+    width: 50px;
+    height: 50px;
+    background-color: rgba(253, 0, 0, 0.095);
+    box-shadow: 0 0 100px rgba(253, 0, 0, 0.095);
+    border-radius: 100%;
+    position: absolute;
+    animation: orbit3 7s infinite;
+    animation-timing-function: linear;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes orbit3 {
+    from {
+        transform: rotate(0) translate(300px) rotate(0);
+        z-index: 1;
+    }
+    to {
+        transform: rotate(360deg) translate(300px) rotate(-360deg);
+        z-index: -2;
+    }
+}
+
+.planet4{
+    width: 50px;
+    height: 50px;
+    background-color: rgb(116 168 99);
+    box-shadow: 0 0 100px rgb(116 168 99);
+    border-radius: 100%;
+    position: absolute;
+    animation: orbit4 9s infinite;
+    animation-timing-function: linear;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes orbit4 {
+    from {
+        transform: rotate(0) translate(400px) rotate(0);
+        z-index: 1;
+    }
+    to {
+        transform: rotate(360deg) translate(400px) rotate(-360deg);
+        z-index: -2;
+    }
+}
+
+.planet5{
+    width: 50px;
+    height: 50px;
+    background-color: rgb(191 175 34);
+    box-shadow: 0 0 100px rgb(191 175 34);
+    border-radius: 100%;
+    position: absolute;
+    animation: orbit5 11s infinite;
+    animation-timing-function: linear;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes orbit5 {
+    from {
+        transform: rotate(0) translate(450px) rotate(0);
+        z-index: 1;
+    }
+    to {
+        transform: rotate(360deg) translate(450px) rotate(-360deg);
+        z-index: -2;
+    }
+}
+
+.planet6{
+    width: 50px;
+    height: 50px;
+    background-color: rgb(48, 45, 47);
+    box-shadow: 0 0 100px rgb(48 45 47);
+    border-radius: 100%;
+    position: absolute;
+    animation: orbit6 13s infinite;
+    animation-timing-function: linear;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes orbit6 {
+    from {
+        transform: rotate(0) translate(500px) rotate(0);
+        z-index: 1;
+    }
+    to {
+        transform: rotate(360deg) translate(500px) rotate(-360deg);
+        z-index: -2;
+    }
+}
+
+.moon{
+    width: 15px;
+    height: 15px;
+    background-color: white;
+    border-radius: 100%;
+    position: absolute;
+    animation: moonorbit 2.5s infinite;
+    animation-timing-function: linear;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes moonorbit {
+    from {
+        transform: rotate(0) translate(50px) rotate(0);
+    }
+    to {
+        transform: rotate(360deg) translate(50px) rotate(-360deg);
+    }
+}
